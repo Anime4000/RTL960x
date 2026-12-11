@@ -183,6 +183,7 @@ Proceed with discipline.
     * [Telegram via #!/bin/bash](https://github.com/Anime4000/RTL960x/discussions/277) <sup>Linux Bash script by [@chiragkrishna](https://github.com/chiragkrishna), sending health report via Telegram Bot</sup>
     * [Grafana](https://github.com/Strykar/GPON) <sup>dashboard and Prometheus collector for DDM-grade PON telemetry by [@Strykar](https://github.com/Strykar).</sup>
     * [GPON Telemetry Dashboard for RouterOS Containers](https://github.com/marfillaster/gpon-telemetry)
+    * [ODI DFP-34X-2C2 firmware mod: telemetry JSON + current Dropbear](https://github.com/marfillaster/odi-gpon-fw-mod) <sup>build-from-source mod of the stock ODI image: read-only optics and PON-state JSON on port 8080 and a current Dropbear, by [@marfillaster](https://github.com/marfillaster)</sup>
 6. [Diagnostic](Docs/DIAG.md)
     * [Factory Reset](Docs/factory_reset.md)
     * [Switch/Roll back Firmware](Docs/fw_part.md)
