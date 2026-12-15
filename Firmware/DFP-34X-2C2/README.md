@@ -13,6 +13,7 @@
 | `M110_sfp_ODI_220923.tar`        | SFU  | ✔️ | provided by [@lanseyujie](https://github.com/Anime4000/RTL960x/issues/24#issuecomment-1297975439) |
 | `M114_sfp_ODI_hybrid_220916.tar` | HGU  | ❌ | provided by [@lanseyujie](https://github.com/Anime4000/RTL960x/issues/24#issuecomment-1297975439) |
 | `M114_sfp_ODI_hybrid_221209.tar` (HSGQ) | HGU  | ❌ | provided by [@physx2494 ](https://github.com/Anime4000/RTL960x/discussions/148#discussioncomment-5802985) |
+| `M114_sfp_ODI_HGU_250620.tar` (HSGQ)    | HGU  | ❌ | `V1.1.4-250620` (`HSGQ-XPON-Stick`), Telnet enabled, SSH disabled; 4-port via [`omci_mib.cfg`](https://hack-gpon.org/ont-odi-realtek-dfp-34x-2c2/#omci-mib-customization) |
 
 # Checksum
 | SHA256 | File name |
@@ -21,6 +22,7 @@
 | `e35f72dca3bb7f39be44167e0bb753f15f357ec4eb5345e8ce1e0d90179a38ab` | M110_sfp_ODI_220923.tar |
 | `dd3741cbb8cb7926fdaa6386750453738dba773053a7090cc10c8018c7bb265d` | M114_sfp_ODI_hybrid_220916.tar |
 | `94348FF82019562AB0D10814D307F5594BC8C4108676E196AA34FE1C413A3C15` | M114_sfp_ODI_hybrid_221209.tar |
+| `8f6a6cd970c3649fda0dba2daf0a4a94a6239379a107a4c46934aeaf4295bc29` | M114_sfp_ODI_HGU_250620.tar |
 
 # HGD SFU Interchangable
 If you upgrade IGD to SFU firmware or vice-versa, it's require to run factory reset via [erase `mtd3` partition](../../Docs/factory_reset.md#reset), then generate new MAC KEY based on MAC Address that you want to set
